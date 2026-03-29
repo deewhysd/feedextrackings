@@ -1,0 +1,5 @@
+{
+  "name": "FedEx Global Tracking Portal",
+  "description": "Professional mobile-optimized tracking portal for FedEx Global shipments with real-time status and fee calculation.",
+  "requestFramePermissions": []
+}
